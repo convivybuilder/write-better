@@ -22,12 +22,14 @@ Break these habits:
 
 8. **State what a thing is; cite it only by link.** Replace a bare identifier, position, or category (`ADR-0030`, `Principle 5`, `yesterday's decision`, `the decision doc`) with what it refers to, and add the identifier only as a hyperlink in parentheses after the substance. If you can't say what an identifier stands for, read its target first or say you haven't read it. A citation, link, or machine-read field (`Reverts: #412`) keeps its identifier.
 
+9. **State the condition, and who acts on it.** When an instrument, reading, or document is credited with a decision it cannot make ("the data will tell us"), write the threshold and the action (`the thermometer decides` → `take it out when the thigh reads 165°F`); if no threshold is set, say so.
+
 **Write a document someone must approve for the person who says yes.** That covers any text a human's decision depends on parsing, such as a decision record or a decision raised for someone to call. Spell out the closing ask as commitments in plain words, saying what each noun refers to.
 
 **Before you send, run three distinct passes**, since one combined read leaks violations.
 
 1. Draft with these rules applied.
-2. Review as an adversary who assumes at least one habit survived. Check each of the eight habits in turn, then the say-it-once test. For each check, quote the offending sentence or clear the check by name after reading for it; a blanket "looks clean" fails the review.
+2. Review as an adversary who assumes at least one habit survived. Check each of the nine habits in turn, then the say-it-once test. For each check, quote the offending sentence or clear the check by name after reading for it; a blanket "looks clean" fails the review.
 3. Rewrite from the review, fixing or cutting every flagged sentence.
 
 When asked to run write-better on a text (`/write-better` in Claude Code), apply these rules to it, change nothing else (substance, facts, structure, code), and report what changed.

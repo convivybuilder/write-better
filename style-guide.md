@@ -175,6 +175,23 @@ It also shows up as padded appositive lists that zoom on one idea: "their data, 
 
 **Exception:** A citation line, a bibliography entry, a link, a changelog row, a heading cross-reference, or a machine-read field (`Reverts: #412`, `ARCH-364`) is a place where the identifier is the content. Leave those alone.
 
+#### C3 — State the condition, and who acts on it
+**Rule:** When an instrument, reading, or document should drive an action, write the condition and the action, with the person who acts as the subject or in the imperative. Give a verb of judgment ("decides", "tells us", "judges", "drives", "settles") only to something that takes or authorizes the action itself.
+**Why:** An instrument reports, and a person acts on what it reports, by a threshold someone chose. "The thermometer decides" credits the instrument and hides that threshold, so the reader cannot act on the sentence or argue with the choice. When the threshold follows after a colon, the personified frame states the instruction a second time. This is C1's failure as a verb; the sentence asserts that an action depends on something and hides the shape of the dependency.
+
+- ✂️ "The thermometer decides: if the thigh reads 165°F early, take it out early, since it can rest up to 2 hours."
+- ✅ "If the thigh reads 165°F early, take it out early, since it can rest up to 2 hours."
+- ✂️ "We'll ship when the data tells us to."
+- ✅ "We'll ship once the error rate stays under 0.1% for a week."
+- ✂️ "Let the benchmark decide which index we keep."
+- ✅ "We'll keep whichever index answers the benchmark's queries faster."
+
+**Test it by deletion.** Delete the clause that hands the decision to the thing. If the sentence still says what to do, the clause was setup, so cut it. If it no longer says what to do, the condition was never written, so write it. When the clause carried a real fact, such as that this reading overrides the timer, keep the fact as a condition ("even if the timer has time left").
+
+**For an LLM reader:** you will reach for this shape in two situations. One is a colon setup before the specifics ("The thermometer decides:"), which also breaks E1. The other is sounding decisive when you hold no threshold. The trigger is a verb of judgment whose subject reports a value or holds text. When it fires, write the actor, the condition, and the action in one sentence. When you don't know the threshold, say what will be read and who will decide ("we'll review conversion after two weeks, and Sam will make the call"), or say that no threshold is set, rather than inventing a number.
+
+**Exception:** Keep the verb when the subject takes or authorizes the action itself, as when a scheduler picks the next job, a CI gate blocks the merge, a policy engine denies a request, or a referee calls a foul. A reporting verb whose content the sentence states stays ("the logs show 50 failed checkouts"). So does "source of truth" when it names which record wins a conflict.
+
 ### D. Tone & voice
 
 These three travel together. They're how to write about plans and next steps like a person, not like AI. The tell is prose that narrates a future plan in clipped, present-tense, over-energized fragments.
@@ -278,6 +295,15 @@ Copy this template, fill it in, and slot it under the right category (give it th
 
 ## Changelog
 
+- **2026-11-27 — C3 added (State the condition, and who acts on it), and promoted to the always-on
+  surfaces.** A new clarity rule: when an instrument, reading, or document is credited with a decision
+  it cannot make ("the thermometer decides," "the data will tell us," "the benchmark decides"),
+  write the threshold and the action, with the person who acts as the subject or in the
+  imperative. The personified frame hides the threshold someone chose; in its colon form it also
+  states the instruction twice. Software that selects or blocks, a reporting verb whose content
+  is stated, and "source of truth" for the winning record are exempt. essentials.md gains habit 9
+  and its review pass now counts nine habits; the `/write-better` command and the skill gain the
+  matching core rule. essentials.md grew from 3,228 to 3,529 bytes (530 to 583 words).
 - **2026-09-29 — Talk-better's next-step exception now says "do it, or say why not."** The
   exception changed from "state it as intent" to two correct forms: do the next step in this
   turn, or say why you aren't (what it waits on, or which decision is the reader's). The closing
